@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python caches and temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+service-account*.json
+
+# Node and build output
+node_modules/
+dist/
+build/
+out/
+coverage/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+
+# Local archives and package files
+*.zip
+*.tar
+*.tar.gz
